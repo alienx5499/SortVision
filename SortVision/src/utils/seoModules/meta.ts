@@ -95,8 +95,7 @@ export const getContributionsMetaTags = (language = 'en'): MetaTagBundle => {
         'contribuciones SortVision, visualizador de algoritmos de código abierto, contribuir a SortVision, contribuciones GitHub, contribuidores del visualizador de algoritmos, proyecto DSA de código abierto, desarrollo de visualización de algoritmos, contribuciones de educación en programación, código abierto de ciencias de la computación',
     },
     hi: {
-      title:
-        'SortVision में योगदान दें - ओपन सोर्स एल्गोरिदम विज़ुअलाइज़र प्रोजेक्ट',
+      title: 'SortVision में योगदान दें - ओपन सोर्स एल्गोरिदम विज़ुअलाइज़र प्रोजेक्ट',
       description:
         'SortVision ओपन सोर्स कम्युनिटी में शामिल हों! दुनिया के सबसे अच्छे एल्गोरिदम विज़ुअलाइज़र में योगदान दें। योगदानकर्ता आंकड़े देखें, योगदान गाइड तक पहुंचें और दुनिया भर के डेवलपर्स के लिए एल्गोरिदम शिक्षा में सुधार करने में मदद करें।',
       keywords:
